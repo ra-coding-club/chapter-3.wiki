@@ -1,5 +1,7 @@
 # JavaScript
 
+<img src="https://cdn-images-1.medium.com/max/1600/1*OF0xEMkWBv-69zvmNs6RDQ.gif" alt="Abstract GIF with JS" />
+
 * JavaScript (JS) is used to add animation and behavior to regular 'ol static HTML/CSS sites
 * JavaScript's official name is **E**uropean **C**omputer **M**anufacturer's **A**ssociation Script (ECMAScript) 
 > JavaScript is a scripting or programming language that allows you to implement complex things on web pages — every time a web page does more than just sit there and display static information for you to look at — displaying timely content updates, interactive maps, animated 2D/3D graphics, scrolling video jukeboxes, etc. — you can bet that JavaScript is probably involved. It is the third layer of the layer cake of standard web technologies. 
